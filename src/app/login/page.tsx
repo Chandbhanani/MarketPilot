@@ -126,7 +126,7 @@ export default function LoginPage() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder={role === 'wholesaler' ? 'wholesaler@demo.com' : 'retailer@demo.com'}
+                placeholder="email@example.com"
                 style={{
                   width: '100%', padding: '11px 14px', fontSize: '0.9375rem',
                   border: '1.5px solid var(--border-default)', borderRadius: 'var(--radius-md)',
@@ -195,23 +195,6 @@ export default function LoginPage() {
             </Link>
           </p>
 
-          <div style={{ marginTop: 36, padding: '14px 18px', borderRadius: 'var(--radius-md)', background: 'var(--bg-surface)', border: '1px solid var(--border-default)' }}>
-            <p style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--text-secondary)', marginBottom: 8, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-              Demo Credentials
-            </p>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
-              {[
-                { role: 'Wholesaler', email: 'wholesaler@demo.com' },
-                { role: 'Retailer', email: 'retailer@demo.com' },
-              ].map((d) => (
-                <div key={d.role} style={{ padding: '8px 10px', borderRadius: 'var(--radius-sm)', background: 'var(--bg-primary)' }}>
-                  <div style={{ fontSize: '0.6875rem', fontWeight: 600, color: 'var(--text-tertiary)', marginBottom: 2 }}>{d.role}</div>
-                  <div style={{ fontSize: '0.75rem', color: 'var(--text-primary)', fontFamily: 'monospace' }}>{d.email}</div>
-                  <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontFamily: 'monospace' }}>demo123</div>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
 
