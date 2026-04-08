@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: marketpilot
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        value: https://dbhiouzomxggnewnnqcw.supabase.co
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false   # Set this manually in Render dashboard
+      - key: PORT
+        value: 3000
