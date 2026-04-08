@@ -22,8 +22,9 @@ export default function MainLayout({ children }: MainLayoutProps) {
     return <>{children}</>;
   }
 
-  // Retailer portal layout
-  if (pathname?.startsWith('/retailer')) {
+  // Retailer portal layout — must be exactly '/retailer' or start with '/retailer/'
+  // Note: '/retailers' is the wholesaler's retailer management page — must NOT match here
+  if (pathname === '/retailer' || pathname?.startsWith('/retailer/')) {
     return (
       <SidebarContext.Provider value={{ collapsed, setCollapsed }}>
         <div style={{ minHeight: '100vh', background: 'var(--bg-primary)' }}>
